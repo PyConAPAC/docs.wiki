@@ -32,6 +32,7 @@ document carefully.
 |30th May 2016 |Deadline for amended proposals + ~ 2 weeks|
 |15th June 2016 Decision on the next PyCon APAC host + ~ 2 weeks|
 
+
 Proposal Workflow
 
 1. Send your proposal as a PDF to: pycon-organizers-apac@googlegroups.com
