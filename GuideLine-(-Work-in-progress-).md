@@ -1,9 +1,11 @@
 PyCon Asia Pacific 2017
 Call for Participation
+
 This is the announcement for the Call for Participation (CFP) for PyCon Asia Pacific
 (APAC) 2017. The purpose of this call is to select an Asia Pacific in-country team
 willing and able to organize the Python conference on-site at their country of origin.
 Introduction
+
 The PyCon APAC conference series is presently ‘owned’ by a group of active volunteers
 that represent PyCon organizers in various Asia Pacific countries. In the past, such
 organizers were sought to host the PyCon APAC brand of the conference as part of
@@ -11,11 +13,13 @@ their in-country PyCon. Since the first PyCon APAC in 2010, interest to host PyC
 APAC has gradually increased, leading to this Call for Participation. It is our hope that
 different Asia Pacific countries will take turns to host as the momentum of Python
 develops in this region.
+
 This Call for Participation is meant to collect proposals from teams wishing to help run
 PyCon Asia Pacific in 2017 in a location they are local to. PyCon APAC 2017 is intended
 to serve as a platform for Python users throughout Asia-Pacific countries to come
 together to meet with fellow Python users. The same can be said for anyone adopting
 an exploratory perspective towards Python.
+
 Timeline for Proposals
 The Call for Participation will run until the following deadline for submissions.
 Proposals must be submitted until midnight on the deadline day, and must adhere to
@@ -28,7 +32,9 @@ review proposals
 + ~ 2 weeks
 30th May 2016 Deadline for amended proposals + ~ 2 weeks
 15th June 2016 Decision on the next PyCon APAC host + ~ 2 weeks
+
 Proposal Workflow
+
 1. Send your proposal as a PDF to: pycon-organizers-apac@googlegroups.com
 2. The committee will review the proposals and possibly request amendments
 directly from the submitters. This is done in private between the submitters and
@@ -40,6 +46,7 @@ active role in discussions.
 4. The final decision for the selection of the on-site team and location will be
 announced by the PAC within two weeks after the deadline for amended proposals.
 What is PyCon APAC
+
 PyCon APAC is the Python conference for countries in the Asia Pacific and Australasia
 region, including countries that do not organize their own PyCon conference. Unlike
 PyCon US and EuroPython where the number of participants are more stable, the
@@ -53,6 +60,7 @@ country. To meet the needs of an international audience however, and as host of
 PyCon APAC, the use of English (or translation to English) in the main and parallel
 tracks is a requirement. PyCon APAC will have:
  At least 2 conference days
+
  More than 2 parallel tracks, with at least 2 tracks in English
 Given the nature of PyCon APAC, we are open to accepting proposal which can only
 host fewer attendees, with 200 attendees being the minimum.
