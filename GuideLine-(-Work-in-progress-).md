@@ -1,4 +1,4 @@
-PyCon Asia Pacific 2017
+**PyCon Asia Pacific 2017**
 Call for Participation
 
 This is the announcement for the Call for Participation (CFP) for PyCon Asia Pacific
@@ -25,13 +25,12 @@ The Call for Participation will run until the following deadline for submissions
 Proposals must be submitted until midnight on the deadline day, and must adhere to
 the requirements specified in this document. Please make sure to read the whole
 document carefully.
-01st March 2016 CFP announcement
-30th April 2016 Deadline for submissions + ~ 8 weeks
-15th May 2016 Deadline for PyCon APAC Committee (PAC) to
-review proposals
-+ ~ 2 weeks
-30th May 2016 Deadline for amended proposals + ~ 2 weeks
-15th June 2016 Decision on the next PyCon APAC host + ~ 2 weeks
+
+|01st March 2016 | CFP announcement|
+|30th April 2016 |Deadline for submissions + ~ 8 weeks |
+|15th May 2016| Deadline for PyCon APAC Committee (PAC) to review proposals + ~ 2 weeks |
+|30th May 2016 |Deadline for amended proposals + ~ 2 weeks|
+|15th June 2016 Decision on the next PyCon APAC host + ~ 2 weeks|
 
 Proposal Workflow
 
