@@ -27,4 +27,4 @@
 ### Thailand
 # contact ( mailing list or something )
 # contribution guide
-# how to run regional pycon guide 
+# how to run regional pycon 
